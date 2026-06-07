@@ -1,5 +1,9 @@
 # Gemini To SO101
 
+
+<video src="https://github.com/user-attachments/assets/a7bc0309-31af-4a77-a9f5-18882c50a3bb
+" width="100%" autoplay muted playsinline loop></video>
+
 This example is a minimal `VLM planning + SO101 inverse kinematics` loop.
 
 Files:
